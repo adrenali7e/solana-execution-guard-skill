@@ -46,7 +46,7 @@ $ python skill/scripts/check_execution.py <TOKEN_MINT> --size-usd 200
 ## Install
 
 ```
-git clone <your-repo-url>
+git clone https://github.com/adrenali7e/solana-execution-guard-skill.git
 cd solana-execution-guard-skill
 ./install.sh          # installs to ~/.claude/skills/solana-execution-guard
 ```
